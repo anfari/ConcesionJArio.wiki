@@ -1,1 +1,1 @@
-Añadir la información de uso para usuarios.
+# Manual de Usuario del ConsesionJArio
