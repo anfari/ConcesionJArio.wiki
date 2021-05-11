@@ -1,4 +1,4 @@
-Welcome to the Proyecto-consecionario wiki!
+Welcome to the Proyecto-concesionario wiki!
 # Aplicación para la Gestión de Concesionarios
 
 
@@ -8,5 +8,8 @@ Esta aplicación esta destinada a la gestión de un concesionario, donde se llev
 
 ### Descripción del proyecto
 
-La aplicación tiene funciones como, registrar los datos de, clientes, ventas, las revisiones que se hagan a los vehículos, etc.. 
-
+###### La aplicación tiene funciones como, registrar los datos de: 
+* Clientes. 
+* Ventas.
+* Empleados del concesionario.
+* Vehiculos del concesionario.
