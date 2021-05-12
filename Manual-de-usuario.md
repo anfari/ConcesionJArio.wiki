@@ -41,6 +41,7 @@ programa. Para saber más de las opciones pulse en cada titulo. </p>
 <br>
 Llegamos a la primera opcion de el menú principal, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
+
 1. <ins><strong>Insertar vehículo nuevo:</strong></ins> Esta opción permite insertar un vehículo nuevo en la lista, con los
 datos que se piden, y lo almacena en la base de datos.
 
@@ -63,6 +64,7 @@ datos que se piden, y lo elimina de la base de datos.
 <br>
 Llegamos a la segunda opcion de el menú principal, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
+
 1. <ins><strong>Insertar clientes nuevo:</strong></ins> Esta opción permite insertar un cliente nuevo en la lista, con los
 datos que se piden, y lo almacena en la base de datos.
 
@@ -85,6 +87,7 @@ datos que se piden, y lo elimina de la base de datos.
 <br>
 Llegamos a la segunda opcion de el menú principal, este menú, tiene seis opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
+
 1. <ins><strong>Insertar empleados nuevo:</strong></ins> Esta opción permite insertar un empleado nuevo en la lista, con los
 datos que se piden, y lo almacena en la base de datos.
 
