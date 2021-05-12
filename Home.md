@@ -4,8 +4,9 @@ Bienvenido al Proyecto-ConcesionJario wiki!
 ### Introducción
 <hr/>
 
-Esta aplicación esta destinada a la gestión de un concesionario, donde se lleva a cabo la venta y compra de vehículos, así como un taller de mecánica donde se hace revisiones de los vehículos. Contiene una base de datos propia para almacenar toda la información que se gestiona en un concesionario.
-Es fácil de gestionar, intuitiva y rápida.
+<p align="justify">Esta aplicación esta destinada a la gestión de un concesionario, donde se lleva a cabo la venta y compra de vehículos de todo tipo, así como el manejo de información de las características de cada vehículo, también almacena la información de cada cliente de nuestro concesionario, y para el manejo de los empleados de la empresa tenemos un menú para que el gerente puede almacenar toda la información de los empleados de la empresa. </p>
+Contiene una base de datos propia para almacenar toda esa información que se gestiona en el concesionario.
+Es <strong>fácil de gestionar, intuitiva y rápida.</strong>
 
 ### Descripción del proyecto
 <hr/>
