@@ -1,4 +1,6 @@
 # Manual de Usuario del ConsesioJArio
+<img src="https://user-images.githubusercontent.com/73592097/118056597-256db800-b382-11eb-9b35-09df852ae999.png">
+<br>
 
 ## Introducción
 En este manual vamos a explicar el correcto funcionamiento de como funciona el menú, así como cada opción y cúal es el funcionamiento de cada uno de ellas.
