@@ -13,8 +13,11 @@ En este manual vamos a explicar el correcto funcionamiento de como funciona el m
 <br>
 <a name="pri">Menu Principal</a>
 <hr>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73592097/117968923-a5623680-b31e-11eb-8f55-000677c0339e.png
+"></p>
 
-![image](https://user-images.githubusercontent.com/73592097/117968923-a5623680-b31e-11eb-8f55-000677c0339e.png)
+</img>
 <br>
 <p align="justify">Nos encontramos con el menú principal, 
 contiene cuatro opciones para gestionar los datos del personal
@@ -31,8 +34,10 @@ programa. Para saber más de las opciones pulse en cada titulo. </p>
 <a name="ven">Menu Ventas</a>
 <hr>
 <br>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73592097/117969360-36d1a880-b31f-11eb-9a89-4782be64780b.png
+"></p>
 
-![image](https://user-images.githubusercontent.com/73592097/117969360-36d1a880-b31f-11eb-9a89-4782be64780b.png)
 <br>
 Llegamos a la primera opcion de el menú principal, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
@@ -51,7 +56,10 @@ datos que se piden, y lo elimina de la base de datos.
 <hr>
 <br>
 
-![image](https://user-images.githubusercontent.com/73592097/117969417-4650f180-b31f-11eb-98a0-b5e0e1730904.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73592097/117969417-4650f180-b31f-11eb-98a0-b5e0e1730904.png
+"></p>
+
 <br>
 Llegamos a la segunda opcion de el menú principal, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
@@ -70,7 +78,10 @@ datos que se piden, y lo elimina de la base de datos.
 <hr>
 <br>
 
-![image](https://user-images.githubusercontent.com/73592097/117969445-4ea92c80-b31f-11eb-8f9f-f8f2164a95ef.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73592097/117969445-4ea92c80-b31f-11eb-8f9f-f8f2164a95ef.png
+"></p>
+
 <br>
 Llegamos a la segunda opcion de el menú principal, este menú, tiene seis opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
