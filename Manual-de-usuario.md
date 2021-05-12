@@ -1,4 +1,15 @@
 # Manual de Usuario del ConsesioJArio
+# Indíce
+
+<br>
+##Menu Principal
+<hr/>
+## Menu Ventas
+<hr/>
+## Menu Clientes
+<hr/>
+## Menu Empleados
+<hr/>
 
 
 ![image](https://user-images.githubusercontent.com/73592097/117968923-a5623680-b31e-11eb-8f55-000677c0339e.png)
