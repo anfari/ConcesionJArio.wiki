@@ -28,21 +28,46 @@ programa. Para saber más de las opciones pulse en cada titulo. </p>
 
 <br>
 <br>
-<a name="pri">Menu Ventas</a>
+<a name="ven">Menu Ventas</a>
 <hr>
 <br>
 
 ![image](https://user-images.githubusercontent.com/73592097/117969360-36d1a880-b31f-11eb-9a89-4782be64780b.png)
-Llegamos a la opción 1 de el menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
-1. 
+Llegamos a la primera opcion de el menú principal, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
+<br>
+1. <ins><strong>Insertar vehículo nuevo:</strong></ins> Esta opción permite insertar un vehículo nuevo en la lista, con los
+datos que se piden, y lo almacena en la base de datos.
 
-<a name="pri">Menu Clientes</a>
+2. <ins><strong>Modificar un vehículo nuevo:</strong></ins> Esta opción permite modificar un vehículo viejo en la lista, por otro nuevo  con los datos que se piden, y lo almacena en la base de datos.
 
-<a name="pri">Menu Empleados</a>
-<hr/>
+3. <ins><strong>Eliminar un vehículo de la lista:</strong></ins> Esta opción permite eliminar un vehículo en la lista, con los
+datos que se piden, y lo elimina de la base de datos.
 
+4. <ins><strong>Obtener un listado de vehículos:</strong></ins> Esta opción permite obtener un listado de los vehículos del concesionario.
+5. <ins><strong>Salir del menú:</strong></ins> Esta opción permite volver al menú principal.
 
+<a name="cli">Menu Clientes</a>
+<hr>
+<br>
 
 ![image](https://user-images.githubusercontent.com/73592097/117969417-4650f180-b31f-11eb-98a0-b5e0e1730904.png)
+<br>
+Llegamos a la segunda opcion de el menú principal, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
+<br>
+1. <ins><strong>Insertar clientes nuevo:</strong></ins> Esta opción permite insertar un cliente nuevo en la lista, con los
+datos que se piden, y lo almacena en la base de datos.
+
+2. <ins><strong>Modificar un cliente nuevo:</strong></ins> Esta opción permite modificar un cliente antiguo en la lista, por otro nuevo  con los datos que se piden, y lo almacena en la base de datos.
+
+3. <ins><strong>Eliminar un cliente de la lista:</strong></ins> Esta opción permite eliminar un cliente en la lista, con los
+datos que se piden, y lo elimina de la base de datos.
+
+4. <ins><strong>Obtener un listado de clientes:</strong></ins> Esta opción permite obtener un listado de los clientes del concesionario.
+5. <ins><strong>Salir del menú:</strong></ins> Esta opción permite volver al menú principal.
+
+<a name="enp">Menu Empleados</a>
+<hr>
+<br>
+
 ![image](https://user-images.githubusercontent.com/73592097/117969445-4ea92c80-b31f-11eb-8f9f-f8f2164a95ef.png)
