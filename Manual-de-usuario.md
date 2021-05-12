@@ -66,8 +66,24 @@ datos que se piden, y lo elimina de la base de datos.
 4. <ins><strong>Obtener un listado de clientes:</strong></ins> Esta opción permite obtener un listado de los clientes del concesionario.
 5. <ins><strong>Salir del menú:</strong></ins> Esta opción permite volver al menú principal.
 
-<a name="enp">Menu Empleados</a>
+<a name="emp">Menu Empleados</a>
 <hr>
 <br>
 
 ![image](https://user-images.githubusercontent.com/73592097/117969445-4ea92c80-b31f-11eb-8f9f-f8f2164a95ef.png)
+<br>
+Llegamos a la segunda opcion de el menú principal, este menú, tiene seis opciones, vamos a ver a continuación para que sirve cada una de ellas:
+<br>
+1. <ins><strong>Insertar empleados nuevo:</strong></ins> Esta opción permite insertar un empleado nuevo en la lista, con los
+datos que se piden, y lo almacena en la base de datos.
+
+2. <ins><strong>Modificar un empleado nuevo:</strong></ins> Esta opción permite modificar un empleado antiguo en la lista, por otro nuevo  con los datos que se piden, y lo almacena en la base de datos.
+
+3. <ins><strong>Eliminar un empleado de la lista:</strong></ins> Esta opción permite eliminar un empleado en la lista, con los
+datos que se piden, y lo elimina de la base de datos.
+
+4. <ins><strong>Listado de empleado:</strong></ins> Esta opción permite obtener un de la lista de todos los empleados del concesionario.
+
+5. <ins><strong>Obtener un listado de empleado:</strong></ins> Esta opción permite obtener un listado de los empleados del concesionario.
+
+6. <ins><strong>Salir del menú:</strong></ins> Esta opción permite volver al menú principal.
