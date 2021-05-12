@@ -1,6 +1,5 @@
-Welcome to the Proyecto-concesionario wiki!
-# Aplicación para la Gestión de Concesionarios
-
+Bienvenido al Proyecto-ConcesionJario wiki!
+# Aplicación para la Gestión de un Concesionario de Vehiculos
 
 ### Introducción
 
