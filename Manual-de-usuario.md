@@ -3,7 +3,7 @@
 <br>
 
 ## Introducción
-En este manual vamos a explicar el correcto funcionamiento de como funciona el menú, así como cada opción y cúal es el funcionamiento de cada uno de ellas.
+<p align="justify">Este manual va destinado al funcionamiento del menú que tiene la aplicación de nuestro concesionario. La explicación va destinada a los usuarios para que conozcan de que se encarga cada una de las opciones que tiene el menú, y su funcionamiento.</p>
 
 ## Indíce
 - <a href="#pri">Menú Principal.</a>
