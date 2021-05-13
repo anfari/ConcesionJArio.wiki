@@ -1,20 +1,3 @@
-## Requisitos de hardware
-Recomendamos tener un ordenador con:
-
-* Un procesador Intel Core i3 o superior
-* 2GB o mas de memoria RAM
-* Al menos 1TB de espacio de disco duro
-
-## Requisitos de software
-
-* Sistema Operativo: Windows, Mac y linux.
-* Version java: 1.8 o superior
-* Compilador de java
-
-
-
-# Indíce
-
 # Requisitos de la aplicación ConsesionJario
 <br>
 <strong>*Estos son los requisitos básicos para instalar la aplicación ConsesionJario,  Si tu dispositivo no cumple estos requisitos, es posible que no disfrutes de una experiencia óptima *</strong><br>
@@ -23,10 +6,9 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 
 <br>
 <br>
+
+## Requisitos hardware
 <table>
-    <tr>
-            <td colspan="3" align="center">Requisitos de la aplicación</td>
-    </tr>
     <tr>
             <td>Nombre</td>
             <td>Descripción</td>
@@ -53,8 +35,14 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
             <td>---</td>
             <td><strong> --- </strong></td>
     </tr>
+</table>
+<br>
+
+## Requisitos Software
+
+<table>
  <tr>
-            <td><strong> - Sistema Operativo: </strong></td>
+            <td><strong> Sistema Operativo: </strong></td>
             <td> Windows, Mac o Linux.</td>
             <td>Windows 8 o superior,Mac(Capitan o superior),Linux(9 o superior)</td>
     </tr>
