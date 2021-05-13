@@ -1,4 +1,11 @@
+# Manual de Instalación
+
+<img src="
+https://user-images.githubusercontent.com/73592097/118132364-87b4d000-b3f7-11eb-8e28-f9abd13bd7f4.png">
+
+
 # Requisitos de la aplicación ConsesionJario
+
 <br>
 <strong>*Estos son los requisitos básicos para instalar la aplicación ConsesionJario,  Si tu dispositivo no cumple estos requisitos, es posible que no disfrutes de una experiencia óptima *</strong><br>
 Para poder compilar y/o realizar cualquier modificación se requiere de lo siguiente
