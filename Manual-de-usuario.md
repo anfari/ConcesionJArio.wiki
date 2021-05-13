@@ -6,57 +6,56 @@
 <p align="justify">Este manual va destinado al funcionamiento del menú que tiene la aplicación de nuestro concesionario. La explicación va destinada a los usuarios para que conozcan de que se encarga cada una de las opciones que tiene el menú, y su funcionamiento.</p>
 
 ## Indíce
-- <a href="#pri">Menú Principal.</a>
-- <a href="#ven">Menú Ventas.</a>
-- <a href="#cli">Menú Clientes.</a>
-- <a href="#emp">Menú Empleados.</a>
+- <a href="#principal">Menú Principal.</a>
+- <a href="#ventas">Menú Ventas.</a>
+- <a href="#clientes">Menú Clientes.</a>
+- <a href="#empleados">Menú Empleados.</a>
+- <a href="#vehiculos">Menú Vehiculos.</a>
 
 
 <br>
-<a name="pri">Menu Principal</a>
-<hr>
+
+## <a name="principal">Menu Principal</a>
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/73592097/117968923-a5623680-b31e-11eb-8f55-000677c0339e.png
-"></p>
-
-</img>
+"></p></img>
 <br>
+
 <p align="justify">Nos encontramos con el menú principal, 
-contiene cuatro opciones para gestionar los datos del personal
-del concesionario, así como, los datos de los clientes y de los coches, y la última opción es para salir del 
+contiene cuatro opciones gestionar el concesionario y la última opción para salir del 
 programa. Para saber más de las opciones pulse en cada titulo. </p>
 
-<br>
-<a href="#ven">Menú Ventas</a> | 
-<a href="#cli">Menú Clientes</a> | 
-<a href="#emp">Menú Empleados</a>
+1. <ins>**Realizar ventas**</ins> nos lleva al  <a href="#ventas">Menú de ventas</a>.
+2. <ins>**Gestionar clientes**</ins> nos lleva al <a href="#clientes">Menú de clientes</a>.
+3. <ins>**Gestionar empleados**</ins> nos lleva al <a href="#empleados">Menú de empleados</a>.
+4. <ins>**Gestionar vehiculos**</ins> nos lleva al <a href="#vehiculos">Menú de vehiculos</a>.
+5. <ins>**Salir**</ins> termina la ejecución del programa.
 
 <br>
-<br>
-<a name="ven">Menu Ventas</a>
-<hr>
+
+## <a name="ventas">Menu Ventas</a>
+
 <br>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/73592097/117969360-36d1a880-b31f-11eb-9a89-4782be64780b.png
 "></p>
 
 <br>
-Llegamos a la primera opcion de el menú principal, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
+El menú de ventas nos permitirá gestionar ventas de vehiculos, este menú tiene cuatro opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
 
-1. <ins><strong>Insertar vehículo nuevo:</strong></ins> Esta opción permite insertar un vehículo nuevo en la lista, con los
-datos que se piden, y lo almacena en la base de datos.
+1. <ins>**Vender vehículo:**</ins> Esta opción permite realizar la venta de un vehiculo, introduciendo los datos del empleado, comprador y vehiculo a vender.
 
-2. <ins><strong>Modificar un vehículo nuevo:</strong></ins> Esta opción permite modificar un vehículo viejo en la lista, por otro nuevo  con los datos que se piden, y lo almacena en la base de datos.
+2. <ins>**Vehículos vendidos**</ins> Esta opción permite consultar una lista de los vehículos vendidos en el concesionario ordenados por cantidad de ventas.
 
-3. <ins><strong>Eliminar un vehículo de la lista:</strong></ins> Esta opción permite eliminar un vehículo en la lista, con los
-datos que se piden, y lo elimina de la base de datos.
+3. <ins>**Listado de vehículos:**</ins> Esta opción permite consultar una lista de todos los vehículos disponibles en el concesionario.
 
-4. <ins><strong>Obtener un listado de vehículos:</strong></ins> Esta opción permite obtener un listado de los vehículos del concesionario.
-5. <ins><strong>Salir del menú:</strong></ins> Esta opción permite volver al menú principal.
+4. <ins>**Salir:**</ins> Esta opción permite volver al menú principal.
 
-<a name="cli">Menu Clientes</a>
-<hr>
+<br>
+
+## <a name="clientes">Menú Clientes</a>
 <br>
 
 <p align="center">
@@ -64,22 +63,25 @@ datos que se piden, y lo elimina de la base de datos.
 "></p>
 
 <br>
-Llegamos a la segunda opcion de el menú principal, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
+El menú de clientes nos permitirá gestionar a los clientes del concesionario, este menú tiene seis opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
 
-1. <ins><strong>Insertar clientes nuevo:</strong></ins> Esta opción permite insertar un cliente nuevo en la lista, con los
-datos que se piden, y lo almacena en la base de datos.
+1. <ins>**Insertar nuevo cliente:**</ins> Esta opción permite insertar un cliente nuevo, introduciendo los datos que se piden, lo almacena en la base de datos.
 
-2. <ins><strong>Modificar un cliente nuevo:</strong></ins> Esta opción permite modificar un cliente antiguo en la lista, por otro nuevo  con los datos que se piden, y lo almacena en la base de datos.
+2. <ins>**Modificar cliente:**</ins> Esta opción permite modificar un clienteya existente, con nuevos datos que se piden, y lo actualiza en la base de datos.
 
-3. <ins><strong>Eliminar un cliente de la lista:</strong></ins> Esta opción permite eliminar un cliente en la lista, con los
-datos que se piden, y lo elimina de la base de datos.
+3. <ins>**Eliminar cliente:**</ins> Esta opción permite eliminar un cliente de la base de datos introduciendo su DNI.
 
-4. <ins><strong>Obtener un listado de clientes:</strong></ins> Esta opción permite obtener un listado de los clientes del concesionario.
-5. <ins><strong>Salir del menú:</strong></ins> Esta opción permite volver al menú principal.
+4. <ins>**Listado de clientes:**</ins> Esta opción permite obtener un listado de todos los clientes del concesionario.
 
-<a name="emp">Menu Empleados</a>
-<hr>
+5. <ins>**Buscar cliente:**</ins> Esta opción permite consultar los datos de un cliente concreto introduciendo su DNI.
+
+6. <ins>**Salir:**</ins> Esta opción permite volver al menú principal.
+
+<br>
+
+## <a name="empleados">Menú Empleados</a>
+
 <br>
 
 <p align="center">
@@ -87,19 +89,38 @@ datos que se piden, y lo elimina de la base de datos.
 "></p>
 
 <br>
-Llegamos a la segunda opcion de el menú principal, este menú, tiene seis opciones, vamos a ver a continuación para que sirve cada una de ellas:
+El menú de empleados nos permitirá gestionar a los empleados del concesionario, este menú tiene seis opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
 
-1. <ins><strong>Insertar empleados nuevo:</strong></ins> Esta opción permite insertar un empleado nuevo en la lista, con los
-datos que se piden, y lo almacena en la base de datos.
+1. <ins>**Insertar empleado:**</ins> Esta opción permite insertar un empleado nuevo, introduciendo los datos que se piden, lo almacena en la base de datos.
 
-2. <ins><strong>Modificar un empleado nuevo:</strong></ins> Esta opción permite modificar un empleado antiguo en la lista, por otro nuevo  con los datos que se piden, y lo almacena en la base de datos.
+2. <ins>**Modificar empleado:**</ins> Esta opción permite modificar un empleado ya existente, con nuevos datos que se piden, y lo actualiza en la base de datos.
 
-3. <ins><strong>Eliminar un empleado de la lista:</strong></ins> Esta opción permite eliminar un empleado en la lista, con los
-datos que se piden, y lo elimina de la base de datos.
+3. <ins>**Eliminar empleado:**</ins> Esta opción permite eliminar un empleado de la base de datos introduciendo su DNI.
 
-4. <ins><strong>Listado de empleado:</strong></ins> Esta opción permite obtener un de la lista de todos los empleados del concesionario.
+4. <ins>**Listado de empleado:**</ins> Esta opción permite obtener un listado de todos los empleados del concesionario.
 
-5. <ins><strong>Obtener un listado de empleado:</strong></ins> Esta opción permite obtener un listado de los empleados del concesionario.
+5. <ins>**Obtener datos empleado:**</ins> Esta opción permite consultar los datos de un empleado concreto introduciendo su DNI.
 
-6. <ins><strong>Salir del menú:</strong></ins> Esta opción permite volver al menú principal.
+6. <ins>**Salir:**</ins> Esta opción permite volver al menú principal.
+
+
+## <a name="vehiculos">Menu Vehiculos</a>
+
+<br>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73592097/117969360-36d1a880-b31f-11eb-9a89-4782be64780b.png
+"></p>
+
+<br>
+Llegamos a la primera opcion de el menú de gestión de vehiculos, este menú, tiene cinco opciones, vamos a ver a continuación para que sirve cada una de ellas:
+<br>
+
+1. <ins>**Insertar vehículo nuevo:**</ins> Esta opción permite insertar un vehículo nuevo, con los datos que se piden, y lo almacena en la base de datos.
+
+2. <ins>**Modificar vehículo:**</ins> Esta opción permite modificar un vehículo ya existente, con nuevos datos que se piden, y lo actualiza en la base de datos.
+
+3. <ins>**Eliminar vehículo:**</ins> Esta opción permite eliminar un vehículo de la base de datos introduciendo sus datos.
+
+4. <ins>**Listado de vehículos:**</ins> Esta opción permite obtener un listado de los vehículos del concesionario.
+5. <ins>**Salir:**</ins> Esta opción permite volver al menú principal.
