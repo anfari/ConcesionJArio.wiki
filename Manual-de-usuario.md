@@ -46,6 +46,11 @@ El menú de ventas nos permitirá gestionar ventas de vehiculos, este menú tien
 <br>
 
 1. <ins>**Vender vehículo:**</ins> Esta opción permite realizar la venta de un vehiculo, introduciendo los datos del empleado, comprador y vehiculo a vender.
+    Los datos que se pedirán son:
+    *Dni del empleado que realiza la venta.
+    *Dni del cliente que realiza la compra
+    *Número de bastidor del vehículo
+
 
 2. <ins>**Vehículos vendidos**</ins> Esta opción permite consultar una lista de los vehículos vendidos en el concesionario ordenados por cantidad de ventas.
 
