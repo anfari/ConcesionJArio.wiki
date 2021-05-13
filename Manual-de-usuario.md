@@ -18,7 +18,7 @@
 ## <a name="principal">Menu Principal</a>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/73592097/117968923-a5623680-b31e-11eb-8f55-000677c0339e.png
+<img src="https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Imagenes/MenuPrincipal.JPG
 "></p></img>
 <br>
 
