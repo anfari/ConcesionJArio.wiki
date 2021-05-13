@@ -87,3 +87,31 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 
 
 # Instalación
+
+# Windows
+<img src="https://user-images.githubusercontent.com/73592097/118173162-20157980-b425-11eb-97bc-7555fb02791a.png" alt="imagen de windows">
+<p align="justify">Pasos para la instalación de java en equipos con el sistema operativo Windows, en primer lugar nos dirigimos a la página oficial y descargamos la versión JDK 1.8 o superior.</p>
+
+<p align="justify">Una vez descargado el archivo, lo ejecutamos y hacemos click en instalar, seguimos los pasos del instalador. Comprobamos que se haya instalado correctamente abriendo la consola CMD y ejecutamos el comando:</p>
+<br>
+
+# MAC
+<img src="https://user-images.githubusercontent.com/73592097/118173857-032d7600-b426-11eb-94ca-30778fa54986.png" alt="logo de mac">
+<br>
+<p align="justify">Pasos para la instalación de java en equipos con el sistema operativo Linux, en primer lugar nos dirigimos a la página oficial de java y descargamos la versión JDK 1.8 o superior.
+Luego nos dirigimos a la terminal de linux, y ejecutamos el comando que de muestra a continuación:</p>
+
+<img src="https://user-images.githubusercontent.com/73592097/118170046-8dbfa680-b421-11eb-91e4-f0a645179366.png">
+<br>
+
+# Linux
+<img src="https://user-images.githubusercontent.com/73592097/118172751-a3829b00-b424-11eb-8424-4cad1d746146.png" alt="imagen de linux">
+<br>
+<p align="justify">Pasos para la instalación de java en equipos con el sistema operativo Linux, en primer lugar nos dirigimos a la página oficial de java y descargamos la versión JDK 1.8 o superior.
+Luego nos dirigimos a la terminal de linux, y ejecutamos el comando que de muestra a continuación:</p>
+
+`sudo apt install openjdk-8-jdk`
+
+<p align="justify">Finalizada la instalación, si queremos comprobar realmente si la aplicación instalada funciona correctamente introducimos el comando que se muestra a continuación:</p>
+
+`java -version`
