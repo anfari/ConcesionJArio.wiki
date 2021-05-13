@@ -2,14 +2,14 @@ Bienvenido al Proyecto-ConcesionJario wiki!
 # Aplicación para la Gestión de un Concesionario de Vehiculos
 
 ## Introducción
-<hr/>
+
 
 <p align="justify">Esta aplicación esta destinada a la gestión de un concesionario, donde se lleva a cabo la venta y compra de vehículos de todo tipo, así como el manejo de información de las características de cada vehículo, también almacena la información de cada cliente de nuestro concesionario, y para el manejo de los empleados de la empresa tenemos un menú para que el gerente puede almacenar toda la información de los empleados de la empresa. </p>
 Contiene una base de datos propia para almacenar toda esa información que se gestiona en el concesionario.
 Es <strong>fácil de gestionar, intuitiva y rápida.</strong>
 
 ## Descripción del proyecto <img src="https://user-images.githubusercontent.com/73592097/118129556-3b1bc580-b3f4-11eb-8ef4-512baa765e00.png" width="60px" height="30px">
-<hr/>
+
 
 #### La aplicación tiene funciones como:
 * <ins>Clientes.</ins> 
