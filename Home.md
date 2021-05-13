@@ -13,9 +13,12 @@ Es <strong>fácil de gestionar, intuitiva y rápida.</strong>
 
 #### La aplicación tiene funciones como:
 * <ins>Clientes.</ins> 
-  - Alta, modificación de datos, busqueda de datos y eliminación de un cliente.
+  - Alta, modificación de datos, busqueda de datos y eliminación de clientes.
+* <ins>Empleados.</ins>
+  - Alta, modificación de datos, busqueda de datos y eliminación de empleados.
+* <ins>Vehiculos.</ins>
+  - Adición, modificación de datos, busqueda de datos y eliminación de vehiculos.
 * <ins>Ventas.</ins>
-  - Alta, modificación de datos, busqueda de datos y eliminación de las ventas de los vehiculos.
-* <ins>Empleados del concesionario.</ins>
-  - Alta, modificación de datos, busqueda de datos y eliminación de un empleado.
+  - Realización, busqueda de datos y consultas de las ventas de los vehiculos.
+
 
