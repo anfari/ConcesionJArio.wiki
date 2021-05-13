@@ -10,30 +10,25 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 ## Requisitos hardware
 <table>
     <tr>
-            <td>Nombre</td>
-            <td>Descripción</td>
-            <td>Versión</td>   
+            <td align="center">Nombre</td>
+            <td align="center">Descripción</td> 
 
    </tr>
     <tr>
             <td><strong> Procesador: </strong></td>
             <td><strong> Intel Core i3</strong> o superior, mínimo1 GHz o más rápido.</td>
-            <td><strong> --- </strong></td>
     </tr>
  <tr>
             <td><strong>RAM: </strong></td>
             <td>Mínimo 2GB para 32 bits o 3GB para 64bits.</td>
-            <td><strong> --- </strong></td>
     </tr>
  <tr>
             <td><strong>Espacio en disco duro: </strong></td>
             <td>2GB para 32 bits o 4GB para 64 bits.</td>
-            <td><strong> --- </strong></td>
     </tr>
  <tr>
             <td><strong>Conexión a Internet </strong>.</td>
             <td>---</td>
-            <td><strong> --- </strong></td>
     </tr>
 </table>
 <br>
@@ -41,6 +36,12 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 ## Requisitos Software
 
 <table>
+<tr>
+            <td align="center">Nombre</td>
+            <td align="center">Descripción</td>
+            <td align="center">Versión</td>   
+
+   </tr>
  <tr>
             <td><strong> Sistema Operativo: </strong></td>
             <td> Windows, Mac o Linux.</td>
