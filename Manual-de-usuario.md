@@ -3,7 +3,7 @@
 <br>
 
 ## Introducción
-<p align="justify">Este manual va destinado al funcionamiento del menú que tiene la aplicación de nuestro concesionario. La explicación va destinada a los usuarios para que conozcan de que se encarga cada una de las opciones que tiene el menú, y su funcionamiento.</p>
+<p align="justify">Con éste manual se pretende explicar el funcionamiento de los distintos menús que tiene la aplicación, con sus respectivas opciones, de nuestro concesionario, de manera que todo tipo de usuario puedan llegar a comprender la aplicación.</p>
 
 ## Indíce
 - <a href="#principal">Menú Principal.</a>
@@ -23,8 +23,8 @@
 <br>
 
 <p align="justify">Nos encontramos con el menú principal, 
-contiene cuatro opciones gestionar el concesionario y la última opción para salir del 
-programa. Para saber más de las opciones pulse en cada titulo. </p>
+contiene cuatro opciones que gestionan el concesionario y la última opción para salir del 
+programa. Para saber más de las opciones pulse en cada título. </p>
 
 1. <ins>**Realizar ventas**</ins> nos lleva al  <a href="#ventas">Menú de ventas</a>.
 2. <ins>**Gestionar clientes**</ins> nos lleva al <a href="#clientes">Menú de clientes</a>.
@@ -42,10 +42,10 @@ programa. Para saber más de las opciones pulse en cada titulo. </p>
 "></p>
 
 <br>
-El menú de ventas nos permitirá gestionar ventas de vehiculos, este menú tiene cuatro opciones, vamos a ver a continuación para que sirve cada una de ellas:
+El menú de ventas nos permitirá gestionar ventas de vehículos, este menú tiene cuatro opciones, vamos a ver a continuación para que sirve cada una de ellas:
 <br>
 
-1. <ins>**Vender vehículo:**</ins> Esta opción permite realizar la venta de un vehiculo, introduciendo los datos del empleado, comprador y vehiculo a vender.
+1. <ins>**Vender vehículo:**</ins> Esta opción permite realizar la venta de un vehículo, introduciendo los datos del empleado, comprador y vehículo a vender.
     Los datos que se pedirán son:
     *Dni del empleado que realiza la venta.
     *Dni del cliente que realiza la compra
@@ -73,7 +73,7 @@ El menú de clientes nos permitirá gestionar a los clientes del concesionario, 
 
 1. <ins>**Insertar nuevo cliente:**</ins> Esta opción permite insertar un cliente nuevo, introduciendo los datos que se piden, lo almacena en la base de datos.
 
-2. <ins>**Modificar cliente:**</ins> Esta opción permite modificar un clienteya existente, con nuevos datos que se piden, y lo actualiza en la base de datos.
+2. <ins>**Modificar cliente:**</ins> Esta opción permite modificar un cliente existente, con nuevos datos que se piden, y lo actualiza en la base de datos.
 
 3. <ins>**Eliminar cliente:**</ins> Esta opción permite eliminar un cliente de la base de datos introduciendo su DNI.
 
