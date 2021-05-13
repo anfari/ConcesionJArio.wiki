@@ -89,7 +89,7 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 # Instalación
 
 # Windows
-<img src="https://user-images.githubusercontent.com/73592097/118173162-20157980-b425-11eb-97bc-7555fb02791a.png" alt="imagen de windows">
+<p align="center"><img src="https://user-images.githubusercontent.com/73592097/118173162-20157980-b425-11eb-97bc-7555fb02791a.png" alt="imagen de windows" height="350px" width="450px"></p>
 <p align="justify">Pasos para la instalación de java en equipos con el sistema operativo Windows, en primer lugar nos dirigimos a la página oficial y descargamos la versión JDK 1.8 o superior, en el siguiente enlace:</p>
 
  [Enlace de la descarga de java](https://www.java.com/es/download/ie_manual.jsp)
@@ -114,7 +114,7 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 <br>
 
 # Linux
-<img src="https://user-images.githubusercontent.com/73592097/118172751-a3829b00-b424-11eb-8424-4cad1d746146.png" alt="imagen de linux">
+<p align="center"><img src="https://user-images.githubusercontent.com/73592097/118172751-a3829b00-b424-11eb-8424-4cad1d746146.png" alt="imagen de linux" height="350px" width="450px"></p>
 <br>
 <p align="justify">Pasos para la instalación de java en equipos con el sistema operativo Linux, en primer lugar nos dirigimos a la página oficial de java y descargamos la versión JDK 1.8 o superior.
 Luego nos dirigimos a la terminal de linux, y ejecutamos el comando que de muestra a continuación:</p>
