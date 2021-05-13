@@ -97,11 +97,17 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 
 # MAC
 <img src="https://user-images.githubusercontent.com/73592097/118173857-032d7600-b426-11eb-94ca-30778fa54986.png" alt="logo de mac">
-<br>
-<p align="justify">Pasos para la instalación de java en equipos con el sistema operativo Linux, en primer lugar nos dirigimos a la página oficial de java y descargamos la versión JDK 1.8 o superior.
-Luego nos dirigimos a la terminal de linux, y ejecutamos el comando que de muestra a continuación:</p>
 
-<img src="https://user-images.githubusercontent.com/73592097/118170046-8dbfa680-b421-11eb-91e4-f0a645179366.png">
+<p align="justify">Pasos para la instalación de java en equipos con el sistema operativo MAC, en primer lugar nos dirigimos a la página oficial de java y descargamos la versión jre-8u65-macosx-x64.dmg.
+<br>
+<p align="justify">A continuación, se nos abre una ventana, clickamos en la aplicación para que se instale, pulsamos el botón siguiente, se nos va a mostrar una ventana similar, a la que nos encontramos a continuación:
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/73592097/118174564-e8a7cc80-b426-11eb-9549-3cb5765e4fb6.png" alt="ventana de instalacion">
+
+
+
 <br>
 
 # Linux
