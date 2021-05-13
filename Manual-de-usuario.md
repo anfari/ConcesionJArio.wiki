@@ -47,10 +47,12 @@ El menú de ventas nos permitirá gestionar ventas de vehículos, este menú tie
 
 1. <ins>**Vender vehículo:**</ins> Esta opción permite realizar la venta de un vehículo, introduciendo los datos del empleado, comprador y vehículo a vender.
     Los datos que se pedirán son:
-    *Dni del empleado que realiza la venta.
-    *Dni del cliente que realiza la compra
-    *Número de bastidor del vehículo
-
+    * Dni del empleado que realiza la venta.
+    > En caso de insertar otro dato que no sea el DNI del empleado, daría error.
+    * Dni del cliente que realiza la compra.
+    > En caso de insertar otro dato que no sea el DNI del cliente, daría error.
+    * Número de bastidor del vehículo.
+    > En caso de insertar otro dato que no sea el número de bastidor, daría error.
 
 2. <ins>**Vehículos vendidos**</ins> Esta opción permite consultar una lista de los vehículos vendidos en el concesionario ordenados por cantidad de ventas.
 
@@ -72,6 +74,7 @@ El menú de clientes nos permitirá gestionar a los clientes del concesionario, 
 <br>
 
 1. <ins>**Insertar nuevo cliente:**</ins> Esta opción permite insertar un cliente nuevo, introduciendo los datos que se piden, lo almacena en la base de datos.
+
 
 2. <ins>**Modificar cliente:**</ins> Esta opción permite modificar un cliente existente, con nuevos datos que se piden, y lo actualiza en la base de datos.
 
