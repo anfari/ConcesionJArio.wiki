@@ -99,7 +99,7 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 
 
 # MAC
-<img src="https://user-images.githubusercontent.com/73592097/118173857-032d7600-b426-11eb-94ca-30778fa54986.png" alt="logo de mac">
+<p align="center"><img src="https://user-images.githubusercontent.com/73592097/118173857-032d7600-b426-11eb-94ca-30778fa54986.png" alt="logo de mac" height="350px" width="450px"></p>
 
 <p align="justify">Pasos para la instalación de java en equipos con el sistema operativo MAC, en primer lugar nos dirigimos a la página oficial de java y descargamos la versión jre-8u65-macosx-x64.dmg.
 <br>
