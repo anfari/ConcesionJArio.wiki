@@ -103,11 +103,13 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 
 <p align="justify">Pasos para la instalación de java en equipos con el sistema operativo MAC, en primer lugar nos dirigimos a la página oficial de java y descargamos la versión jre-8u65-macosx-x64.dmg.
 <br>
+<a href="https://www.java.com/es/download/" alt="Enlace de descarga">Pulse aquí para ir a la descarga</a>
+<br>
 <p align="justify">A continuación, se nos abre una ventana, clickamos en la aplicación para que se instale, pulsamos el botón siguiente, se nos va a mostrar una ventana similar, a la que nos encontramos a continuación:
 
 <br>
 
-<img src="https://user-images.githubusercontent.com/73592097/118174564-e8a7cc80-b426-11eb-9549-3cb5765e4fb6.png" alt="ventana de instalacion">
+<p align="center"><img src="https://user-images.githubusercontent.com/73592097/118174564-e8a7cc80-b426-11eb-9549-3cb5765e4fb6.png" alt="ventana de instalacion"></p>
 
 
 
