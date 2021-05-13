@@ -37,6 +37,7 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
             <td><strong>Conexión a Internet </strong>.</td>
             <td>---</td>
     </tr>
+
 </table>
 <br>
 
@@ -73,6 +74,11 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
             <td><strong> Navegadores Web: </strong></td>
             <td>---</td>
             <td>Internet Explorer 7.0 o superior, Firefox 3.6 o superior, Google Chrome 80.0.4430.85 o superior</td>
+    </tr>
+     <tr>
+            <td><strong>Maven </strong>.</td>
+            <td>Compatibilidada con java</td>
+            <td>Version compatible con java</td>
     </tr>
 </table>
 
