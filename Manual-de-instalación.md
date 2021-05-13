@@ -35,7 +35,7 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
    </tr>
     <tr>
             <td><strong> Procesador: </strong></td>
-            <td><strong> 1 GHz </strong>o más rápido.</td>
+            <td><strong> Intel Core i3</strong> o superior, mínimo1 GHz o más rápido.</td>
             <td><strong> --- </strong></td>
     </tr>
  <tr>
