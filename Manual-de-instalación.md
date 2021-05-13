@@ -90,10 +90,13 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 
 # Windows
 <img src="https://user-images.githubusercontent.com/73592097/118173162-20157980-b425-11eb-97bc-7555fb02791a.png" alt="imagen de windows">
-<p align="justify">Pasos para la instalación de java en equipos con el sistema operativo Windows, en primer lugar nos dirigimos a la página oficial y descargamos la versión JDK 1.8 o superior.</p>
+<p align="justify">Pasos para la instalación de java en equipos con el sistema operativo Windows, en primer lugar nos dirigimos a la página oficial y descargamos la versión JDK 1.8 o superior, en el siguiente enlace:</p>
 
-<p align="justify">Una vez descargado el archivo, lo ejecutamos y hacemos click en instalar, seguimos los pasos del instalador. Comprobamos que se haya instalado correctamente abriendo la consola CMD y ejecutamos el comando:</p>
+ [Enlace de la descarga de java](https://www.java.com/es/download/ie_manual.jsp)
+
+<p align="justify">Una vez descargado el archivo, lo ejecutamos y hacemos click en instalar, seguimos los pasos del instalador. Comprobamos que se haya instalado correctamente abriendo la consola CMD y ejecutamos el comando siguiente:</p>
 <br>
+
 
 # MAC
 <img src="https://user-images.githubusercontent.com/73592097/118173857-032d7600-b426-11eb-94ca-30778fa54986.png" alt="logo de mac">
