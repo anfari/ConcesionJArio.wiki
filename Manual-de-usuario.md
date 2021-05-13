@@ -38,7 +38,7 @@ programa. Para saber más de las opciones pulse en cada titulo. </p>
 
 <br>
 <p align="center">
-<img src="https://user-images.githubusercontent.com/73592097/117969360-36d1a880-b31f-11eb-9a89-4782be64780b.png
+<img src="https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Imagenes/MenuVentas.JPG
 "></p>
 
 <br>
@@ -59,7 +59,7 @@ El menú de ventas nos permitirá gestionar ventas de vehiculos, este menú tien
 <br>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/73592097/117969417-4650f180-b31f-11eb-98a0-b5e0e1730904.png
+<img src="https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Imagenes/MenuClientes.JPG
 "></p>
 
 <br>
@@ -85,7 +85,7 @@ El menú de clientes nos permitirá gestionar a los clientes del concesionario, 
 <br>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/73592097/117969445-4ea92c80-b31f-11eb-8f9f-f8f2164a95ef.png
+<img src="https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Imagenes/MenuEmpleados.JPG
 "></p>
 
 <br>
@@ -109,7 +109,7 @@ El menú de empleados nos permitirá gestionar a los empleados del concesionario
 
 <br>
 <p align="center">
-<img src="https://user-images.githubusercontent.com/73592097/117969360-36d1a880-b31f-11eb-9a89-4782be64780b.png
+<img src="https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Imagenes/MenuVehiculos.JPG
 "></p>
 
 <br>
