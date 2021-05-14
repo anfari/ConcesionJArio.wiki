@@ -1,0 +1,1 @@
+![Actividad](https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Diagramas/Instituto-Actividad_Antonio.jpg)
