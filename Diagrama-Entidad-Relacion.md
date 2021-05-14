@@ -1,3 +1,3 @@
-# Diagrama Entidad-Relacion
-
-[Diagrama de Caso de Uso](![image](https://drive.google.com/file/d/1xdfOvrpL_b7cd1B1qofZl6O4OOKoodS6/view?usp=sharing))
+# Diagrama Entidad-Relación
+<p>Este modelo entidad-relación del ConcesionJario, representa de manera simplificada los componentes que participan en un proceso de la gestion de la base de datos y el modo en el que estos se relacionan entre sí.</p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73592097/118202690-5d443080-b452-11eb-8492-6db9456c9be3.png" alt="Diagrama entidad-relación" height="1000px"></p>
