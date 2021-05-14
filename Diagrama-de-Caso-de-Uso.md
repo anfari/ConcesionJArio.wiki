@@ -1,1 +1,1 @@
-![CasoUso](https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Diagramas/Instituto-CasoUso_Antonio.jpg)
+![CasoUso](https://raw.githubusercontent.com/anfari/ConcesionJArio/main/Diagramas/Concesionario-Caso%20de%20Uso.jpg)
