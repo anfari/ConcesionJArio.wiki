@@ -1,1 +1,1 @@
-![Actividad](https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Diagramas/Instituto-Actividad_Antonio.jpg)
+![Actividad](https://raw.githubusercontent.com/anfari/ConcesionJArio/main/Diagramas/Concesionario-Actividad.jpg)
