@@ -11,7 +11,7 @@ Es <strong>fácil de gestionar, intuitiva y rápida.</strong>
 
 ## ¿Por qué elegir nuestra aplicación?
 * <p align="justify">La aplicación ofrece una amplia gama de servicios, tiene una base de datos la cual gestiona todos los datos de la empresa, como por ejemplo los datos de los clientes, los datos de los vehículos o los datos de los empleados. El empleado puede buscar los datos de un cliente especifífico, también puede modificar algún dato en concreto de ese cliente o si quiere dar de baja al cliente.</p>
-* <p align="justify">En cuanto a la interfaz, es muy sencilla de utilizar,  </p>
+* <p align="justify">En cuanto a la interfaz, es muy sencilla de utilizar. </p>
 
 ## Descripción del proyecto <img src="https://user-images.githubusercontent.com/73592097/118129556-3b1bc580-b3f4-11eb-8ef4-512baa765e00.png" width="60px" height="30px">
 
