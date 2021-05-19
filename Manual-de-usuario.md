@@ -18,19 +18,49 @@
 ## <a name="principal">Menu Principal</a>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/anfari/Proyecto-concesionario/main/Imagenes/MenuPrincipal.JPG
-"></p></img>
+<img src="https://user-images.githubusercontent.com/73592097/118892673-28742580-b8f9-11eb-8efd-408e5cefdf0b.png
+"></p>
 <br>
 
-<p align="justify">Nos encontramos con el menú principal, 
-contiene cuatro opciones que gestionan el concesionario y la última opción para salir del 
+<p align="justify">Nos encontramos con el menú principal, que
+contiene dos opciones, (acceso gerentes y acceso empleados) para gestionar el concesionario y la última opción para salir del 
 programa. Para saber más de las opciones pulse en cada título. </p>
+
+1. <ins>**Acceso Gerentes**</ins> nos lleva al <a href="#gerente">Menú de Gerentes</a>.
+2. <ins>**Acceso Empleados**</ins> nos lleva al <a href="#empleados">Menú de Empleados</a>.
+3. <ins>**Salir**</ins> termina la ejecución del programa.
+
+<br>
+
+## <a name="gerente">Menu Gerentes</a>
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/73592097/118893948-3165f680-b8fb-11eb-8fd5-ae0cf77d29c2.png">
+</p>
+<br>
+
+<p align="justify">En el menú de gerentes, podemos hacer todas las gestiones del concesionario, da acceso a todos los datos que hay en el concesionario, donde podremos gestionar toda la información, veamos las opciones a elegir:</p>
 
 1. <ins>**Realizar ventas**</ins> nos lleva al  <a href="#ventas">Menú de ventas</a>.
 2. <ins>**Gestionar clientes**</ins> nos lleva al <a href="#clientes">Menú de clientes</a>.
 3. <ins>**Gestionar empleados**</ins> nos lleva al <a href="#empleados">Menú de empleados</a>.
 4. <ins>**Gestionar vehiculos**</ins> nos lleva al <a href="#vehiculos">Menú de vehiculos</a>.
 5. <ins>**Salir**</ins> termina la ejecución del programa.
+
+<br>
+
+## <a name="empleados">Menu Empleado</a>
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/73592097/118894508-498a4580-b8fc-11eb-85a8-50c30a83a854.png">
+</p>
+<br>
+
+<p align="justify">En el menú de empleados, podemos hacer las gestiones de realizar ventas y gestionar los vehiculos del concesionario, veamos las opciones a elegir:</p>
+
+1. <ins>**Realizar ventas**</ins> nos lleva al  <a href="#ventas">Menú de ventas</a>.
+2. <ins>**Gestionar vehiculos**</ins> nos lleva al <a href="#vehiculos">Menú de vehiculos</a>.
+3. <ins>**Salir**</ins> termina la ejecución del programa.
 
 <br>
 
