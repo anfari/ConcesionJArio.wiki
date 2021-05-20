@@ -29,11 +29,17 @@ Es <strong>fácil de gestionar, intuitiva y rápida.</strong>
 ## Autores <img src="https://user-images.githubusercontent.com/73592097/118130090-e2006180-b3f4-11eb-8c48-6288ce7a6dae.png" width="30px" height="30px"> 
 
 
-Menciona a todos aquellos que ayudaron a levantar el proyecto desde sus inicios
+<p>Menciona a todos aquellos que ayudaron a levantar el proyecto desde sus inicios</p>
 <br>
-<img src="https://user-images.githubusercontent.com/73592097/118130887-c47fc780-b3f5-11eb-9110-d076adf7fb95.png" width="20px" height="20px"> *****Antonio Fariña Ortiz*****
+
+<img src="https://user-images.githubusercontent.com/73592097/118984543-80e90880-b975-11eb-8309-f5bab0a6aa9a.png" width="60px" height="60px">
 <br>
-<img src="https://user-images.githubusercontent.com/73592097/118130887-c47fc780-b3f5-11eb-9110-d076adf7fb95.png" width="20px" height="20px">
-*****Jesús Joel Meneses Meneses*****
+<a href="https://github.com/anfari" alt="Enlace a github">Antonio Fariña Ortiz</a>
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/73592097/118984543-80e90880-b975-11eb-8309-f5bab0a6aa9a.png" width="60px" height="60px">
+<br>
+<a href="https://github.com/joel92MM" alt="Enlace a github">Jesús Joel Meneses Meneses</a>
 
 
