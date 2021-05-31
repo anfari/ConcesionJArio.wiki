@@ -1,4 +1,3 @@
-# Diagrama de Caso de Uso
 
 <p>Los diagramas de casos de uso representan las acciones que pueden realizar cada uno de los usuarios de la aplicación.</p>
 
