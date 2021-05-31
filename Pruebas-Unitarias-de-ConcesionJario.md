@@ -1,4 +1,4 @@
-# Pruebas Unitarias de ConcesionJario
+
 <p align="center"><img src="https://user-images.githubusercontent.com/73592097/118203745-9b425400-b454-11eb-85ae-a7da9f48d002.png" alt="logo junit"></p>
 
 # Introducción
