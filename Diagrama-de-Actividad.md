@@ -1,4 +1,4 @@
-# Diagrama de Actividad
+
 
 <p>El diagrama de actividad muestra actividades ejecutadas por el sistema de la aplicacion.</p>
 
