@@ -6,3 +6,11 @@
 <p align="justify">Mediante las pruebas unitarias o también llamados test, se pretende comprobar que un fragmento de código funciona correctamente. Es un procedimiento más de los que se llevan a cabo dentro de una metodología ágil de trabajo, porque puedene ayudar el resultado final de tu aplicación.</p>
 <p align="justify"></p>
 
+# Cobertura obtenida del proyecto ConcesionJario
+<p align="">
+A continuación veremos el porcentaje de la cobertura total, mediante la herramienta Jacoco obtenida del proyecto.
+</p>
+
+<img src="https://user-images.githubusercontent.com/73592097/120185840-a0e8b980-c20a-11eb-8e3e-590ad6bd029b.png" alt="Porcentaje de cobertura">
+
+
