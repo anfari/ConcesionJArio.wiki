@@ -13,6 +13,6 @@
 A continuación veremos el porcentaje de la cobertura total, mediante la herramienta Jacoco obtenida del proyecto.
 </p>
 
-<img src="https://user-images.githubusercontent.com/73592097/120185840-a0e8b980-c20a-11eb-8e3e-590ad6bd029b.png" alt="Porcentaje de cobertura">
+<img src="https://user-images.githubusercontent.com/73592097/120187117-4e100180-c20c-11eb-82a6-41a18a8060f2.png" alt="Porcentaje de cobertura">
 
 
