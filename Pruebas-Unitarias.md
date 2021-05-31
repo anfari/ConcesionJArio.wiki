@@ -4,7 +4,9 @@
 # Introducción
 
 <p align="justify">Mediante las pruebas unitarias o también llamados test, se pretende comprobar que un fragmento de código funciona correctamente. Es un procedimiento más de los que se llevan a cabo dentro de una metodología ágil de trabajo, porque puedene ayudar el resultado final de tu aplicación.</p>
-<p align="justify"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/73592097/120186809-e48ff300-c20b-11eb-875b-f67ebc9bd21a.png" alt="imagen"</p>
+
+<br>
 
 # Cobertura obtenida del proyecto ConcesionJario
 <p align="">
